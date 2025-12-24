@@ -1,0 +1,154 @@
+{
+  "order_faq": {
+    "1": {
+      "question": "How do I track my order?",
+      "answer": "You can track your order using the tracking number sent to your email. Visit our tracking page and enter your order number (ORD-XXXX-XXXXXX) or tracking number. You'll see real-time updates on your package location and estimated delivery date.",
+      "category": "order_tracking"
+    },
+    "2": {
+      "question": "How long does delivery take?",
+      "answer": "Standard shipping takes 5-7 business days. Express shipping takes 2-3 business days. International shipping varies by destination (typically 10-21 days). Delivery times start from when your order ships, not when ordered.",
+      "category": "shipping"
+    },
+    "3": {
+      "question": "Do you offer free shipping?",
+      "answer": "Yes! We offer free standard shipping on all orders over $50. For orders under $50, standard shipping is $9.99. Express and overnight shipping fees apply based on your location.",
+      "category": "shipping"
+    },
+    "4": {
+      "question": "When will my order arrive?",
+      "answer": "Your estimated delivery date is shown in your confirmation email and in your account under 'My Orders'. If your order hasn't arrived by the promised date, please contact our support team with your order number.",
+      "category": "delivery"
+    },
+    "5": {
+      "question": "Can I cancel my order?",
+      "answer": "You can cancel orders that haven't shipped yet. Log into your account, go to 'My Orders', and click 'Cancel Order'. If the order has already shipped, you'll need to initiate a return once it arrives.",
+      "category": "orders"
+    }
+  },
+  "returns_faq": {
+    "1": {
+      "question": "What is your return policy?",
+      "answer": "We offer a 30-day return policy for all items in original condition with original packaging. Items must be returned within 30 days of delivery. Defective items can be returned within 60 days.",
+      "category": "returns"
+    },
+    "2": {
+      "question": "How do I start a return?",
+      "answer": "Log into your account, go to 'My Orders', find the item you want to return, and click 'Return Item'. Follow the prompts to select your reason and print a prepaid return label. Drop off the package at any UPS location.",
+      "category": "returns"
+    },
+    "3": {
+      "question": "Is there a restocking fee?",
+      "answer": "Non-defective items have a 10% restocking fee. This means you'll receive 90% of your purchase price back. Defective or damaged items are refunded 100% without restocking fees.",
+      "category": "returns"
+    },
+    "4": {
+      "question": "When will I get my refund?",
+      "answer": "Refunds are processed within 5-7 business days after we receive and inspect your returned item. The refund is issued to your original payment method. You may see the refund in your account immediately, but it can take 1-2 business days to appear on your card.",
+      "category": "refunds"
+    },
+    "5": {
+      "question": "Can I return items purchased at a discount?",
+      "answer": "Yes, discounted items can be returned. You'll receive a refund based on the discounted price you paid, not the original price (minus restocking fee if applicable).",
+      "category": "returns"
+    }
+  },
+  "payment_faq": {
+    "1": {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards (Visa, Mastercard, American Express, Discover), PayPal, Apple Pay, Google Pay, and Bank transfers. For certain orders, we also offer Buy Now, Pay Later options.",
+      "category": "payment"
+    },
+    "2": {
+      "question": "Why was my payment declined?",
+      "answer": "Payment declines can happen for several reasons: insufficient funds, incorrect card details, security flags, or payment gateway issues. Please verify your card details and try again. If problems persist, contact your bank or try another payment method.",
+      "category": "payment"
+    },
+    "3": {
+      "question": "Is my payment information secure?",
+      "answer": "Yes, absolutely. We use industry-standard SSL encryption and PCI DSS compliance to protect your payment information. We never store full credit card details - only the last 4 digits are saved for convenience.",
+      "category": "security"
+    },
+    "4": {
+      "question": "Can I change my payment method?",
+      "answer": "You can update your payment method in your account settings before placing an order. For existing orders, contact our support team with your order number.",
+      "category": "payment"
+    },
+    "5": {
+      "question": "Do you charge tax?",
+      "answer": "Sales tax is calculated automatically at checkout based on your shipping address. Tax rates vary by state and are displayed before you complete your purchase.",
+      "category": "billing"
+    }
+  },
+  "product_faq": {
+    "1": {
+      "question": "How can I find product size/specifications?",
+      "answer": "Detailed specifications are listed on each product page under 'Details' and 'Specifications' tabs. This includes dimensions, weight, materials, and color options. Size charts are available for clothing items.",
+      "category": "products"
+    },
+    "2": {
+      "question": "Are products authentic?",
+      "answer": "100% authentic. All our products are sourced directly from manufacturers or authorized distributors. We're committed to quality and stand behind every item we sell.",
+      "category": "products"
+    },
+    "3": {
+      "question": "Do you price match?",
+      "answer": "Yes, we offer price matching on identical items from authorized retailers. If you find a lower price within 7 days of purchase, we'll match it. Contact us with proof of the lower price.",
+      "category": "pricing"
+    },
+    "4": {
+      "question": "When will out-of-stock items be available?",
+      "answer": "Out-of-stock items show an estimated restock date on the product page. You can sign up for 'Back in Stock' notifications to be alerted when the item becomes available.",
+      "category": "inventory"
+    },
+    "5": {
+      "question": "How do I get warranty information?",
+      "answer": "Warranty information is listed on the product page and in your order confirmation. Most electronics have 1-year manufacturer warranties. Extended warranties are available for purchase at checkout.",
+      "category": "warranty"
+    }
+  },
+  "account_faq": {
+    "1": {
+      "question": "How do I create an account?",
+      "answer": "Click 'Sign Up' at the top right of the homepage. Enter your email and create a password. You'll receive a confirmation email - click the link to verify your account. Then add your shipping and billing information.",
+      "category": "account"
+    },
+    "2": {
+      "question": "I forgot my password. How do I reset it?",
+      "answer": "Click 'Forgot Password?' on the login page. Enter your email address. You'll receive a password reset link via email. Click it and create a new password.",
+      "category": "account"
+    },
+    "3": {
+      "question": "How do I update my profile information?",
+      "answer": "Log into your account, go to 'Settings' or 'Account Settings', and click 'Edit Profile'. You can update your personal information, shipping addresses, and billing information.",
+      "category": "account"
+    },
+    "4": {
+      "question": "Can I delete my account?",
+      "answer": "Yes, you can delete your account in Settings. Note that this will remove your order history and saved information. You can still access previous orders if needed for returns.",
+      "category": "account"
+    },
+    "5": {
+      "question": "How do I unsubscribe from emails?",
+      "answer": "Click the 'Unsubscribe' link at the bottom of any marketing email. Or log into your account and go to 'Notification Preferences' to customize which emails you receive.",
+      "category": "preferences"
+    }
+  },
+  "contact_faq": {
+    "1": {
+      "question": "How can I contact customer support?",
+      "answer": "You can reach our support team through: Live chat (available 9am-9pm EST), Email (support@ecommerce.com, response within 24 hours), Phone (1-800-SHOP-NOW), or by submitting a contact form on our website.",
+      "category": "support"
+    },
+    "2": {
+      "question": "What are your support hours?",
+      "answer": "Our customer support team is available Monday-Friday 9am-9pm EST, Saturday 10am-6pm EST, and Sunday 12pm-6pm EST. For urgent issues, you can leave a message anytime and we'll respond within 24 hours.",
+      "category": "support"
+    },
+    "3": {
+      "question": "How quickly will my issue be resolved?",
+      "answer": "Simple issues are typically resolved within 1-2 hours. Complex issues may take 24-48 hours. Urgent issues (damaged items, missing orders) receive priority and are handled within 4-6 hours.",
+      "category": "support"
+    }
+  }
+}

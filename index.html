@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Customer Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            display: flex;
+            width: 100%;
+            max-width: 1200px;
+            height: 90vh;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .sidebar {
+            width: 280px;
+            background: #f8f9fa;
+            border-right: 1px solid #e9ecef;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        
+        .sidebar-header {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .conversation-list {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .conversation-item {
+            padding: 10px 12px;
+            border-radius: 6px;
+            background: white;
+            border: 1px solid #dee2e6;
+            cursor: pointer;
+            font-size: 13px;
+            color: #495057;
+            transition: all 0.2s;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .conversation-item:hover {
+            background: #e7f3ff;
+            border-color: #667eea;
+        }
+        
+        .conversation-item.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+        
+        .new-chat-btn {
+            width: 100%;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            margin-top: auto;
+            transition: background 0.2s;
+        }
+        
+        .new-chat-btn:hover {
+            background: #5568d3;
+        }
+        
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            padding: 20px;
+            border-bottom: 1px solid #e9ecef;
+            background: white;
+        }
+        
+        .header h1 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .header p {
+            font-size: 13px;
+            color: #6c757d;
+        }
+        
+        .messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .message {
+            display: flex;
+            gap: 12px;
+            animation: slideIn 0.3s ease;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .message.user {
+            justify-content: flex-end;
+        }
+        
+        .message-content {
+            max-width: 60%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .message.user .message-content {
+            background: #667eea;
+            color: white;
+        }
+        
+        .message.assistant .message-content {
+            background: #f0f2f5;
+            color: #2c3e50;
+        }
+        
+        .message-meta {
+            font-size: 12px;
+            color: #999;
+            margin-top: 4px;
+        }
+        
+        .message-info {
+            display: flex;
+            gap: 8px;
+            margin-top: 8px;
+            font-size: 12px;
+        }
+        
+        .badge {
+            padding: 2px 8px;
+            border-radius: 12px;
+            background: #e7f3ff;
+            color: #667eea;
+            font-weight: 500;
+        }
+        
+        .badge.escalated {
+            background: #fce4e4;
+            color: #c33;
+        }
+        
+        .input-area {
+            padding: 20px;
+            border-top: 1px solid #e9ecef;
+            background: white;
+        }
+        
+        .input-form {
+            display: flex;
+            gap: 10px;
+            align-items: flex-end;
+        }
+        
+        .input-wrapper {
+            flex: 1;
+        }
+        
+        .input-wrapper textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 14px;
+            resize: none;
+            max-height: 100px;
+            min-height: 40px;
+        }
+        
+        .input-wrapper textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        
+        .send-btn {
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background 0.2s;
+            height: 40px;
+            min-width: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .send-btn:hover:not(:disabled) {
+            background: #5568d3;
+        }
+        
+        .send-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .loading {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #667eea;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+        
+        .loading.multiple {
+            display: flex;
+            gap: 4px;
+        }
+        
+        .loading.multiple span {
+            animation-delay: calc(0.1s * var(--index));
+        }
+        
+        .empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: #adb5bd;
+        }
+        
+        .empty-state-icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                height: auto;
+            }
+            
+            .sidebar {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #e9ecef;
+                max-height: 200px;
+            }
+            
+            .message-content {
+                max-width: 85%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-header">Conversations</div>
+            <div class="conversation-list" id="conversationList">
+            </div>
+            <button class="new-chat-btn" onclick="startNewConversation()">New Chat</button>
+        </div>
+        
+        <div class="main">
+            <div class="header">
+                <h1>Customer Support Assistant</h1>
+                <p>How can we help you today?</p>
+            </div>
+            
+            <div class="messages" id="messages">
+                <div class="empty-state">
+                    <div class="empty-state-icon">💬</div>
+                    <p>Start a conversation to get help</p>
+                </div>
+            </div>
+            
+            <div class="input-area">
+                <form class="input-form" onsubmit="sendMessage(event)">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="messageInput" 
+                            placeholder="Type your question here..."
+                            rows="1"
+                            onkeypress="handleKeypress(event)"
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="send-btn" id="sendBtn" title="Send message (Ctrl+Enter)">
+                        ➤
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        const API_BASE = 'http://localhost:8000/api';
+        let currentConversationId = null;
+        let conversations = {};
+        
+        async function startNewConversation() {
+            currentConversationId = generateId();
+            conversations[currentConversationId] = {
+                id: currentConversationId,
+                messages: [],
+                created: new Date()
+            };
+            
+            updateConversationList();
+            clearMessages();
+            document.getElementById('messageInput').focus();
+        }
+        
+        async function sendMessage(event) {
+            event.preventDefault();
+            
+            const input = document.getElementById('messageInput');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            if (!currentConversationId) {
+                await startNewConversation();
+            }
+            
+            // Disable send button
+            const sendBtn = document.getElementById('sendBtn');
+            sendBtn.disabled = true;
+            
+            // Add user message to UI
+            addMessageToUI(message, 'user');
+            input.value = '';
+            input.style.height = '40px';
+            
+            try {
+                // Call API
+                const response = await fetch(`${API_BASE}/chat`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        message: message,
+                        conversation_id: currentConversationId
+                    })
+                });
+                
+                if (!response.ok) {
+                    throw new Error('API error');
+                }
+                
+                const data = await response.json();
+                
+                // Add assistant message
+                addMessageToUI(
+                    data.response,
+                    'assistant',
+                    {
+                        intent: data.intent,
+                        confidence: data.confidence,
+                        tools: data.tools_used,
+                        sources: data.sources,
+                        escalated: data.escalated
+                    }
+                );
+                
+                // Store conversation
+                conversations[currentConversationId].messages.push(
+                    { role: 'user', content: message },
+                    { role: 'assistant', content: data.response }
+                );
+                
+            } catch (error) {
+                addMessageToUI(
+                    'Sorry, I encountered an error processing your request. Please try again.',
+                    'assistant'
+                );
+                console.error('Error:', error);
+            } finally {
+                sendBtn.disabled = false;
+                input.focus();
+            }
+        }
+        
+        function addMessageToUI(content, role, metadata = {}) {
+            const messagesContainer = document.getElementById('messages');
+            
+            // Clear empty state
+            const emptyState = messagesContainer.querySelector('.empty-state');
+            if (emptyState) {
+                emptyState.remove();
+            }
+            
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${role}`;
+            
+            let html = `<div class="message-content">${escapeHtml(content)}`;
+            
+            if (role === 'assistant' && metadata.intent) {
+                html += `<div class="message-info">
+                    <span class="badge ${metadata.escalated ? 'escalated' : ''}">
+                        ${metadata.intent} (${(metadata.confidence * 100).toFixed(0)}%)
+                    </span>`;
+                
+                if (metadata.escalated) {
+                    html += `<span class="badge escalated">⚠ Escalated</span>`;
+                }
+                
+                if (metadata.tools && metadata.tools.length > 0) {
+                    html += `<span class="badge">Tools: ${metadata.tools.join(', ')}</span>`;
+                }
+                
+                html += `</div>`;
+            }
+            
+            html += `</div>`;
+            messageDiv.innerHTML = html;
+            
+            messagesContainer.appendChild(messageDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+        
+        function updateConversationList() {
+            const list = document.getElementById('conversationList');
+            list.innerHTML = '';
+            
+            Object.values(conversations).forEach(conv => {
+                const item = document.createElement('div');
+                item.className = `conversation-item ${conv.id === currentConversationId ? 'active' : ''}`;
+                item.textContent = conv.messages[0]?.substring(0, 30) || 'New Conversation';
+                item.onclick = () => switchConversation(conv.id);
+                list.appendChild(item);
+            });
+        }
+        
+        function switchConversation(convId) {
+            currentConversationId = convId;
+            clearMessages();
+            updateConversationList();
+            
+            // Reload conversation history
+            const conv = conversations[convId];
+            conv.messages.forEach(msg => {
+                addMessageToUI(msg.content, msg.role);
+            });
+        }
+        
+        function clearMessages() {
+            const messagesContainer = document.getElementById('messages');
+            messagesContainer.innerHTML = '<div class="empty-state"><div class="empty-state-icon">💬</div><p>Conversation started</p></div>';
+        }
+        
+        function handleKeypress(event) {
+            if (event.ctrlKey && event.key === 'Enter') {
+                sendMessage(event);
+            }
+        }
+        
+        function generateId() {
+            return 'conv_' + Math.random().toString(36).substr(2, 9);
+        }
+        
+        function escapeHtml(text) {
+            const map = {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#039;'
+            };
+            return text.replace(/[&<>"']/g, m => map[m]);
+        }
+        
+        // Initialize
+        startNewConversation();
+    </script>
+</body>
+</html>
