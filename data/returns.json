@@ -1,0 +1,35 @@
+[
+  {
+    "order_id": "ORD-2024-006",
+    "type": "return",
+    "status": "completed",
+    "requested_date": "2024-04-18",
+    "received_date": "2024-04-22",
+    "reason": "Product was not loud enough",
+    "refund_amount": 129.00,
+    "refund_status": "completed",
+    "method": "original_payment_method"
+  },
+  {
+    "order_id": "ORD-2024-004",
+    "type": "cancellation",
+    "status": "completed",
+    "requested_date": "2024-03-15",
+    "received_date": null,
+    "reason": "Customer changed mind before shipping",
+    "refund_amount": 799.00,
+    "refund_status": "completed",
+    "method": "card_reversal"
+  },
+  {
+    "order_id": "ORD-2024-008",
+    "type": "return",
+    "status": "requested",
+    "requested_date": "2024-05-15",
+    "received_date": null,
+    "reason": "Wrong color delivered",
+    "refund_amount": 349.00,
+    "refund_status": "pending",
+    "method": "original_payment_method"
+  }
+]

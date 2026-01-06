@@ -1,0 +1,22 @@
+[
+  {"customer_id": "CUST-001", "name": "Amit Sharma", "email": "amit.sharma@example.com", "phone": "+91-9876543201", "segment": "Prime"},
+  {"customer_id": "CUST-002", "name": "Neha Verma", "email": "neha.verma@example.com", "phone": "+91-9876543202", "segment": "Standard"},
+  {"customer_id": "CUST-003", "name": "Rahul Singh", "email": "rahul.singh@example.com", "phone": "+91-9876543203", "segment": "Prime"},
+  {"customer_id": "CUST-004", "name": "Priya Nair", "email": "priya.nair@example.com", "phone": "+91-9876543204", "segment": "Standard"},
+  {"customer_id": "CUST-005", "name": "Karan Mehta", "email": "karan.mehta@example.com", "phone": "+91-9876543205", "segment": "Prime"},
+  {"customer_id": "CUST-006", "name": "Sneha Iyer", "email": "sneha.iyer@example.com", "phone": "+91-9876543206", "segment": "Standard"},
+  {"customer_id": "CUST-007", "name": "Vikram Rao", "email": "vikram.rao@example.com", "phone": "+91-9876543207", "segment": "Prime"},
+  {"customer_id": "CUST-008", "name": "Ananya Gupta", "email": "ananya.gupta@example.com", "phone": "+91-9876543208", "segment": "Standard"},
+  {"customer_id": "CUST-009", "name": "Rohit Jain", "email": "rohit.jain@example.com", "phone": "+91-9876543209", "segment": "Prime"},
+  {"customer_id": "CUST-010", "name": "Deepika Kulkarni", "email": "deepika.kulkarni@example.com", "phone": "+91-9876543210", "segment": "Standard"},
+  {"customer_id": "CUST-011", "name": "Sanjay Patel", "email": "sanjay.patel@example.com", "phone": "+91-9876543211", "segment": "Prime"},
+  {"customer_id": "CUST-012", "name": "Meera Joshi", "email": "meera.joshi@example.com", "phone": "+91-9876543212", "segment": "Prime"},
+  {"customer_id": "CUST-013", "name": "Arjun Reddy", "email": "arjun.reddy@example.com", "phone": "+91-9876543213", "segment": "Standard"},
+  {"customer_id": "CUST-014", "name": "Pooja Desai", "email": "pooja.desai@example.com", "phone": "+91-9876543214", "segment": "Standard"},
+  {"customer_id": "CUST-015", "name": "Manish Kumar", "email": "manish.kumar@example.com", "phone": "+91-9876543215", "segment": "Prime"},
+  {"customer_id": "CUST-016", "name": "Shreya Banerjee", "email": "shreya.banerjee@example.com", "phone": "+91-9876543216", "segment": "Prime"},
+  {"customer_id": "CUST-017", "name": "Nikhil Das", "email": "nikhil.das@example.com", "phone": "+91-9876543217", "segment": "Standard"},
+  {"customer_id": "CUST-018", "name": "Isha Malhotra", "email": "isha.malhotra@example.com", "phone": "+91-9876543218", "segment": "Standard"},
+  {"customer_id": "CUST-019", "name": "Rakesh Yadav", "email": "rakesh.yadav@example.com", "phone": "+91-9876543219", "segment": "Prime"},
+  {"customer_id": "CUST-020", "name": "Swati Chawla", "email": "swati.chawla@example.com", "phone": "+91-9876543220", "segment": "Prime"}
+]

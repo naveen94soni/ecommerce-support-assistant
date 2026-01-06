@@ -1,0 +1,228 @@
+[
+  {
+    "order_id": "ORD-2024-001",
+    "customer_id": "CUST-001",
+    "status": "delivered",
+    "order_date": "2024-01-15",
+    "delivery_date": "2024-01-20",
+    "total": 999.99,
+    "items": [
+      {"sku": "LAP-15-BASE", "name": "NovaBook 15\" Laptop", "qty": 1, "price": 899.99},
+      {"sku": "USB-C-1M", "name": "USB‑C Cable 1m", "qty": 1, "price": 20.00}
+    ],
+    "payment": {
+      "method": "card",
+      "status": "captured",
+      "transaction_id": "TXN-10001"
+    },
+    "shipping": {
+      "address": "Flat 501, MG Road, Bengaluru",
+      "city": "Bengaluru",
+      "pincode": "560001",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-002",
+    "customer_id": "CUST-002",
+    "status": "shipped",
+    "order_date": "2024-02-03",
+    "delivery_date": null,
+    "total": 249.00,
+    "items": [
+      {"sku": "BT-HDST-01", "name": "Blaze Wireless Headphones", "qty": 1, "price": 199.00},
+      {"sku": "CASE-HP", "name": "Headphone Carry Case", "qty": 1, "price": 50.00}
+    ],
+    "payment": {
+      "method": "upi",
+      "status": "captured",
+      "transaction_id": "TXN-10002"
+    },
+    "shipping": {
+      "address": "Apt 12, Andheri East, Mumbai",
+      "city": "Mumbai",
+      "pincode": "400059",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-003",
+    "customer_id": "CUST-003",
+    "status": "processing",
+    "order_date": "2024-03-10",
+    "delivery_date": null,
+    "total": 1499.00,
+    "items": [
+      {"sku": "PHN-5G-01", "name": "SkyOne 5G Smartphone", "qty": 1, "price": 1499.00}
+    ],
+    "payment": {
+      "method": "card",
+      "status": "pending",
+      "transaction_id": null
+    },
+    "shipping": {
+      "address": "Sector 21, Noida",
+      "city": "Noida",
+      "pincode": "201301",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-004",
+    "customer_id": "CUST-004",
+    "status": "cancelled",
+    "order_date": "2024-03-15",
+    "delivery_date": null,
+    "total": 799.00,
+    "items": [
+      {"sku": "TAB-10-01", "name": "TabPro 10\" Tablet", "qty": 1, "price": 799.00}
+    ],
+    "payment": {
+      "method": "card",
+      "status": "refunded",
+      "transaction_id": "TXN-10004"
+    },
+    "shipping": {
+      "address": "HSR Layout, Bengaluru",
+      "city": "Bengaluru",
+      "pincode": "560102",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-005",
+    "customer_id": "CUST-005",
+    "status": "delivered",
+    "order_date": "2024-04-02",
+    "delivery_date": "2024-04-06",
+    "total": 59.00,
+    "items": [
+      {"sku": "MS-WL-01", "name": "Wireless Mouse", "qty": 1, "price": 29.00},
+      {"sku": "KB-USB-01", "name": "USB Keyboard", "qty": 1, "price": 30.00}
+    ],
+    "payment": {
+      "method": "cod",
+      "status": "paid_on_delivery",
+      "transaction_id": "TXN-COD-10005"
+    },
+    "shipping": {
+      "address": "Civil Lines, Delhi",
+      "city": "New Delhi",
+      "pincode": "110054",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-006",
+    "customer_id": "CUST-006",
+    "status": "returned",
+    "order_date": "2024-04-10",
+    "delivery_date": "2024-04-14",
+    "total": 129.00,
+    "items": [
+      {"sku": "SPKR-BT-01", "name": "Bluetooth Speaker", "qty": 1, "price": 129.00}
+    ],
+    "payment": {
+      "method": "card",
+      "status": "refunded",
+      "transaction_id": "TXN-10006"
+    },
+    "shipping": {
+      "address": "Banjara Hills, Hyderabad",
+      "city": "Hyderabad",
+      "pincode": "500034",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-007",
+    "customer_id": "CUST-007",
+    "status": "delivered",
+    "order_date": "2024-05-01",
+    "delivery_date": "2024-05-04",
+    "total": 39.00,
+    "items": [
+      {"sku": "COV-PHN-01", "name": "Phone Case", "qty": 1, "price": 19.00},
+      {"sku": "SCRN-GRD-01", "name": "Screen Protector", "qty": 1, "price": 20.00}
+    ],
+    "payment": {
+      "method": "upi",
+      "status": "captured",
+      "transaction_id": "TXN-10007"
+    },
+    "shipping": {
+      "address": "Koregaon Park, Pune",
+      "city": "Pune",
+      "pincode": "411001",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-008",
+    "customer_id": "CUST-008",
+    "status": "out_for_delivery",
+    "order_date": "2024-05-10",
+    "delivery_date": null,
+    "total": 349.00,
+    "items": [
+      {"sku": "SMRT-WTCH-01", "name": "FitTrack Smartwatch", "qty": 1, "price": 349.00}
+    ],
+    "payment": {
+      "method": "card",
+      "status": "captured",
+      "transaction_id": "TXN-10008"
+    },
+    "shipping": {
+      "address": "Salt Lake, Kolkata",
+      "city": "Kolkata",
+      "pincode": "700091",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-009",
+    "customer_id": "CUST-009",
+    "status": "payment_failed",
+    "order_date": "2024-05-20",
+    "delivery_date": null,
+    "total": 1299.00,
+    "items": [
+      {"sku": "LAP-14-01", "name": "NovaBook 14\" Laptop", "qty": 1, "price": 1299.00}
+    ],
+    "payment": {
+      "method": "card",
+      "status": "failed",
+      "transaction_id": null,
+      "failure_reason": "Bank declined the transaction"
+    },
+    "shipping": {
+      "address": "Navrangpura, Ahmedabad",
+      "city": "Ahmedabad",
+      "pincode": "380009",
+      "country": "India"
+    }
+  },
+  {
+    "order_id": "ORD-2024-010",
+    "customer_id": "CUST-010",
+    "status": "delivered",
+    "order_date": "2024-06-01",
+    "delivery_date": "2024-06-03",
+    "total": 89.00,
+    "items": [
+      {"sku": "GAM-MSE-01", "name": "Gaming Mouse", "qty": 1, "price": 59.00},
+      {"sku": "MSE-PAD-01", "name": "Mouse Pad", "qty": 1, "price": 30.00}
+    ],
+    "payment": {
+      "method": "upi",
+      "status": "captured",
+      "transaction_id": "TXN-10010"
+    },
+    "shipping": {
+      "address": "Alwarpet, Chennai",
+      "city": "Chennai",
+      "pincode": "600018",
+      "country": "India"
+    }
+  }
+]

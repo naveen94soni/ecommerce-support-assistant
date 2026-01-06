@@ -1,0 +1,226 @@
+[
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.026086956521739132,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-24 12:43:43.885760"
+    },
+    "timestamp": "2025-12-24T12:43:43.888900"
+  },
+  {
+    "intent": "returns",
+    "metrics": {
+      "relevance_score": 0.03232323232323233,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-24 12:45:57.771120"
+    },
+    "timestamp": "2025-12-24T12:45:57.771120"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.021333333333333336,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:29:46.278787"
+    },
+    "timestamp": "2025-12-25T08:29:46.294819"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.012698412698412698,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:37:42.195777"
+    },
+    "timestamp": "2025-12-25T08:37:42.195777"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.02461538461538462,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:38:09.523739"
+    },
+    "timestamp": "2025-12-25T08:38:09.523739"
+  },
+  {
+    "intent": "payment_issues",
+    "metrics": {
+      "relevance_score": 0.030303030303030304,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:39:29.482548"
+    },
+    "timestamp": "2025-12-25T08:39:29.482548"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.034782608695652174,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:41:45.048483"
+    },
+    "timestamp": "2025-12-25T08:41:45.048483"
+  },
+  {
+    "intent": "returns",
+    "metrics": {
+      "relevance_score": 0.05263157894736842,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:42:23.478310"
+    },
+    "timestamp": "2025-12-25T08:42:23.478310"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.04,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:43:10.567284"
+    },
+    "timestamp": "2025-12-25T08:43:10.567284"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.03333333333333333,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:44:27.679956"
+    },
+    "timestamp": "2025-12-25T08:44:27.679956"
+  },
+  {
+    "intent": "refunds",
+    "metrics": {
+      "relevance_score": 0.022641509433962266,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:45:14.771311"
+    },
+    "timestamp": "2025-12-25T08:45:14.771311"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.025,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:45:57.370220"
+    },
+    "timestamp": "2025-12-25T08:45:57.370220"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.007207207207207207,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2025-12-25 08:46:37.436426"
+    },
+    "timestamp": "2025-12-25T08:46:37.436426"
+  },
+  {
+    "intent": "faq",
+    "metrics": {
+      "relevance_score": 0.01230769230769231,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2026-01-06 15:00:01.509653"
+    },
+    "timestamp": "2026-01-06T15:00:01.509653"
+  },
+  {
+    "intent": "faq",
+    "metrics": {
+      "relevance_score": 0.02727272727272727,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2026-01-06 15:01:46.608357"
+    },
+    "timestamp": "2026-01-06T15:01:46.608357"
+  },
+  {
+    "intent": "order_status",
+    "metrics": {
+      "relevance_score": 0.010666666666666668,
+      "hallucination_score": 0.0,
+      "tool_accuracy": 1.0,
+      "intent_accuracy": 0.5,
+      "user_satisfaction": null,
+      "resolution_time": 0.0,
+      "escalation_rate": 0.0,
+      "timestamp": "2026-01-06 15:02:43.393029"
+    },
+    "timestamp": "2026-01-06T15:02:43.393029"
+  }
+]
